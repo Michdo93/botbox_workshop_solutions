@@ -1,8 +1,7 @@
 <?xml version='1.0' ?>
 <launch>
 
-        <include file="$(find-pkg-share my_rmf_env)/launch/start_botbox_env_world.launch.xml"/>
-        
+
         <include file="$(find-pkg-share tortoisebot_gazebo)/launch/spawn.launch.xml">
                 <arg name="robot_name" value="boxbot_2"/>
                 <arg name="robot_file" value="tortoisebot_multi_sim.xacro"/>
