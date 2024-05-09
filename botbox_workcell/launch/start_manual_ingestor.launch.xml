@@ -1,0 +1,14 @@
+<launch>
+
+       <arg name="hri_station_name" default="station_x"/>
+
+        <include file="$(find-pkg-share botbox_workcell)/launch/start_gui.launch.xml">
+                <arg name="hri_station_name" value="$(var hri_station_name)"/>
+                <arg name="mode" value="ingestor"/>
+        </include>
+
+        <include file="$(find-pkg-share botbox_workcell)/launch/manual_ingestor_v2.launch.py">
+                <arg name="hri_station_name" value="$(var hri_station_name)"/>
+        </include>
+
+</launch>

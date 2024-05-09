@@ -1,0 +1,18 @@
+<?xml version='1.0' ?>
+
+<launch>
+  <arg name="use_sim_time" default="false"/>
+  <arg name="failover_mode" default="false"/>
+  <arg name="map_name" default="botbox_env"/>
+
+  <!-- Common launch -->
+  <include file="$(find-pkg-share my_rmf_env)/launch/common.launch.xml">
+    <arg name="use_sim_time" value="$(var use_sim_time)"/>
+    <arg name="viz_config_file" value ="$(find-pkg-share my_rmf_env)/rviz_config/$(var map_name).rviz"/>
+    <arg name="config_file" value="$(find-pkg-share my_rmf_env)/rmf_config/$(var map_name).building.yaml"/>
+    <arg name="dashboard_config_file" value="$(find-pkg-share my_rmf_env)/dashboard_config/$(var map_name)/dashboard_config.json"/>
+  </include>
+
+
+
+</launch>

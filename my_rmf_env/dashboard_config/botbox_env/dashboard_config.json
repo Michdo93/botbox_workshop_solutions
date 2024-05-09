@@ -1,0 +1,63 @@
+{
+  "world_name": "BotBox Env Dashboard",
+  "valid_task": [
+    "Loop",
+    "Delivery"
+  ],
+  "task": {
+    "Delivery": {
+      "option": {
+        "storage_1_2_to_dock1": {
+          "pickup_place_name": "storage_1_2",
+          "pickup_dispenser": "storage_1_2_dispenser",
+          "dropoff_place_name": "dock1",
+          "dropoff_ingestor": "dock1_ingestor"
+        },
+        "storage_1_2_to_dock2": {
+          "pickup_place_name": "storage_1_2",
+          "pickup_dispenser": "storage_1_2_dispenser",
+          "dropoff_place_name": "dock2",
+          "dropoff_ingestor": "dock2_ingestor"
+        },
+        "storage_1_2_to_dock3": {
+          "pickup_place_name": "storage_1_2",
+          "pickup_dispenser": "storage_1_2_dispenser",
+          "dropoff_place_name": "dock3",
+          "dropoff_ingestor": "dock3_ingestor"
+        },
+        "storage_3_4_to_dock1": {
+          "pickup_place_name": "storage_3_4",
+          "pickup_dispenser": "storage_3_4_dispenser",
+          "dropoff_place_name": "dock1",
+          "dropoff_ingestor": "dock1_ingestor"
+        },
+        "storage_3_4_to_dock2": {
+          "pickup_place_name": "storage_3_4",
+          "pickup_dispenser": "storage_3_4_dispenser",
+          "dropoff_place_name": "dock2",
+          "dropoff_ingestor": "dock2_ingestor"
+        },
+        "storage_3_4_to_dock3": {
+          "pickup_place_name": "storage_3_4",
+          "pickup_dispenser": "storage_3_4_dispenser",
+          "dropoff_place_name": "dock3",
+          "dropoff_ingestor": "dock3_ingestor"
+        }
+      }
+    },
+    "Loop": {
+      "places": [
+        "charger2",
+        "dock1",
+        "dock2",
+        "dock3",
+        "storage_1_2",
+        "storage_3_4"
+      ]
+    },
+    "Clean": {},
+    "Station": {},
+    "Patrol": {},
+    "Charging": {}
+  }
+}

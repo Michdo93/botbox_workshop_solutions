@@ -1,0 +1,14 @@
+<?xml version='1.0' ?>
+<launch>
+
+    <arg name="config_file_box_bot" default="$(find-pkg-share botbox_fleet_adapter)/config/botbox_config.yaml" description="Config for the bot box"/>
+    <arg name="nav_graph_box_bot" default="$(find-pkg-share my_rmf_env)/maps/botbox_env/nav_graphs/0.yaml" description="Graf for the bot box"/>
+
+    <!-- Box Bots Adapter systems-->
+    <node pkg="botbox_fleet_adapter" exec="robot_api_server_botbox"  output="screen">
+    </node>
+
+    <node pkg="botbox_fleet_adapter" exec="fleet_adapter"  output="screen" args="-c $(var config_file_box_bot) -n $(var nav_graph_box_bot) --use_sim_time">
+    </node>
+
+</launch>

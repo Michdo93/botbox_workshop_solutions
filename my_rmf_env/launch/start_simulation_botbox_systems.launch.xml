@@ -1,0 +1,59 @@
+<?xml version='1.0' ?>
+
+<launch>
+
+    <!-- Start Map server launch -->
+    <include file="$(find-pkg-share tortoisebot_navigation)/launch/start_map_server_multi.launch.py">
+        <arg name="use_sim_time" value="True"/>
+    </include>
+
+
+    <!-- Navigation for each botbox -->
+    <include file="$(find-pkg-share tortoisebot_navigation)/launch/start_navigation_multi.launch.xml">
+        <arg name="use_sim_time" value="True"/>
+        <arg name="robot_name" value="boxbot_1"/>
+    </include>
+
+    <include file="$(find-pkg-share tortoisebot_navigation)/launch/start_navigation_multi.launch.xml">
+        <arg name="use_sim_time" value="True"/>
+        <arg name="robot_name" value="boxbot_2"/>
+    </include>
+
+    <include file="$(find-pkg-share tortoisebot_navigation)/launch/start_navigation_multi.launch.xml">
+        <arg name="use_sim_time" value="True"/>
+        <arg name="robot_name" value="boxbot_3"/>
+    </include>
+
+
+    <!-- Battery systems for each botbox -->
+    <include file="$(find-pkg-share tortoisebot_rmf_utils)/launch/start_battery.launch.xml">
+        <arg name="robot_name" value="boxbot_1"/>
+    </include>
+
+    <include file="$(find-pkg-share tortoisebot_rmf_utils)/launch/start_battery.launch.xml">
+        <arg name="robot_name" value="boxbot_2"/>
+    </include>
+
+    <include file="$(find-pkg-share tortoisebot_rmf_utils)/launch/start_battery.launch.xml">
+        <arg name="robot_name" value="boxbot_3"/>
+    </include>
+
+
+    <!-- RMF to NAV for each botbox -->
+    <include file="$(find-pkg-share rmf_to_nav)/launch/start_rmf_to_nav_v3.launch.xml">
+        <arg name="fleet_name" value="boxbot"/>
+        <arg name="robot_name" value="boxbot_1"/>
+    </include>
+
+    <include file="$(find-pkg-share rmf_to_nav)/launch/start_rmf_to_nav_v3.launch.xml">
+        <arg name="fleet_name" value="boxbot"/>
+        <arg name="robot_name" value="boxbot_2"/>
+    </include>
+
+    <include file="$(find-pkg-share rmf_to_nav)/launch/start_rmf_to_nav_v3.launch.xml">
+        <arg name="fleet_name" value="boxbot"/>
+        <arg name="robot_name" value="boxbot_3"/>
+    </include>
+
+
+</launch>

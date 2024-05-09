@@ -1,0 +1,12 @@
+<launch>
+
+        <arg name="hri_station_name" default="station_x"/>
+        <arg name="mode" default="dispenser"/>
+
+
+        <include file="$(find-pkg-share botbox_workcell)/launch/ros2_human_interface.launch.py">
+                <arg name="hri_station_name" value="$(var hri_station_name)"/>
+                <arg name="mode" value="$(var mode)"/>
+        </include>
+
+</launch>

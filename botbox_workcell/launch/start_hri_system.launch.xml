@@ -1,0 +1,22 @@
+<launch>
+
+   <include file="$(find-pkg-share botbox_workcell)/launch/start_manual_dispenser.launch.xml">
+         <arg name="hri_station_name" value="storage_1_2"/>
+   </include>
+
+   <include file="$(find-pkg-share botbox_workcell)/launch/start_manual_dispenser.launch.xml">
+         <arg name="hri_station_name" value="storage_3_4"/>
+   </include>
+
+   
+   <include file="$(find-pkg-share botbox_workcell)/launch/start_manual_ingestor.launch.xml">
+         <arg name="hri_station_name" value="dock1"/>
+   </include>
+   <include file="$(find-pkg-share botbox_workcell)/launch/start_manual_ingestor.launch.xml">
+         <arg name="hri_station_name" value="dock2"/>
+   </include>
+   <include file="$(find-pkg-share botbox_workcell)/launch/start_manual_ingestor.launch.xml">
+         <arg name="hri_station_name" value="dock3"/>
+   </include>
+
+</launch>
